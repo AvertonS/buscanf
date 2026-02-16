@@ -1,0 +1,23 @@
+buscanf/
+├── api/
+│   └── receber.php          # Endpoint que recebe os XMLs
+├── app/
+│   ├── bootstrap.php         # Inicialização (sessão, banco, constantes)
+│   ├── functions.php         # Funções auxiliares
+│   └── layout.php            # Layout base (opcional, para páginas web)
+├── storage/
+│   └── xmls/                 # Onde os XMLs serão salvos fisicamente
+├── public/
+│   ├── index.php             (opcional, redireciona para login ou lista)
+│   ├── login.php             # Tela de login (opcional, se quiser autenticação)
+│   ├── logout.php            # Logout
+│   ├── xmls.php              # Lista os XMLs recebidos (protegido)
+│   └── xml_ver.php           # Visualiza um XML específico
+├── monitor/
+│   ├── monitor.js            # Script Node.js para monitorar pasta e enviar
+│   └── package.json          # Dependências do Node
+├── .htaccess                 (opcional, para reescrita de URL)
+└── config.php                # Configurações (banco, token, etc.)
+
+
+
